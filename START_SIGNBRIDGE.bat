@@ -9,9 +9,31 @@ echo   SignBridge - Offline-Capable ISL + ASL + Custom Studio
 echo ========================================================
 echo.
 
+powershell -NoProfile -Command "$c = New-Object System.Net.Sockets.TcpClient; try { $c.Connect('127.0.0.1', 4174); $c.Close(); exit 0 } catch { exit 1 }"
+if %errorlevel%==0 (
+    echo SignBridge is already running at http://127.0.0.1:4174/
+    start "" "http://127.0.0.1:4174/"
+    echo Opened browser. You can close this window safely.
+    timeout /t 4 >nul
+    exit /b 0
+)
+
+if exist "dist" if not exist "node_modules" (
+    where python >nul 2>nul
+    if not errorlevel 1 (
+        echo [Offline Mode] Starting pre-built SignBridge Studio at http://127.0.0.1:4174/ ...
+        echo Keep this window open while using SignBridge. Press Ctrl+C to stop.
+        echo.
+        start "" "http://127.0.0.1:4174/"
+        python -m http.server 4174 --bind 127.0.0.1 --directory dist
+        pause
+        exit /b 0
+    )
+)
+
 where node >nul 2>nul
 if errorlevel 1 (
-    echo [ERROR] Node.js was not found on PATH. Please install Node.js 20+ from https://nodejs.org/
+    echo [ERROR] Node.js ^(20+^) or Python ^(3.10+ with pre-built web\dist^) is needed to serve SignBridge.
     pause
     exit /b 1
 )
@@ -34,15 +56,6 @@ if not exist "dist" (
         pause
         exit /b 1
     )
-)
-
-powershell -NoProfile -Command "$c = New-Object System.Net.Sockets.TcpClient; try { $c.Connect('127.0.0.1', 4174); $c.Close(); exit 0 } catch { exit 1 }"
-if %errorlevel%==0 (
-    echo SignBridge is already running at http://127.0.0.1:4174/
-    start "" "http://127.0.0.1:4174/"
-    echo Opened browser. You can close this window safely.
-    timeout /t 4 >nul
-    exit /b 0
 )
 
 echo [3/3] Starting SignBridge Studio at http://127.0.0.1:4174/ ...
