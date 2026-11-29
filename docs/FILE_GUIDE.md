@@ -7,8 +7,6 @@ Every file in this repository has a focused responsibility. Below is a complete 
 ## Root & Documentation
 
 - [README.md](../README.md) — Project overview, Mermaid pipeline diagram, model metrics table, quickstart, and shortcuts.
-- [START_SIGNBRIDGE.bat](../START_SIGNBRIDGE.bat) — Windows 1-double-click launcher that starts SignBridge at `http://127.0.0.1:4174/` and opens your browser.
-- [RUN_ALL_TESTS.bat](../RUN_ALL_TESTS.bat) — Runs Python ML tests, `tsc --noEmit`, Vitest unit tests, and `vite build`.
 - [docs/HOW_IT_WORKS_PLAIN_ENGLISH.md](../docs/HOW_IT_WORKS_PLAIN_ENGLISH.md) — Plain-English explanation without technical jargon.
 - [docs/ARCHITECTURE_AND_ML.md](../docs/ARCHITECTURE_AND_ML.md) — Mathematical & deep learning engineering reference.
 - [docs/FILE_GUIDE.md](../docs/FILE_GUIDE.md) — This file-by-file map.
