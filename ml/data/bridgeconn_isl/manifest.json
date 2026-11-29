@@ -1,0 +1,2288 @@
+[
+  {
+    "clip_id": "s1_1430",
+    "shard": 1,
+    "raw_key": "1430",
+    "transcript": "scared",
+    "lemma": "afraid",
+    "frames": 113,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s2_1606",
+    "shard": 2,
+    "raw_key": "1606",
+    "transcript": "fear",
+    "lemma": "afraid",
+    "frames": 98,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_2853",
+    "shard": 5,
+    "raw_key": "2853",
+    "transcript": "feared",
+    "lemma": "afraid",
+    "frames": 114,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_1149",
+    "shard": 1,
+    "raw_key": "1149",
+    "transcript": "asked",
+    "lemma": "ask",
+    "frames": 102,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s4_2644",
+    "shard": 4,
+    "raw_key": "2644",
+    "transcript": "ask",
+    "lemma": "ask",
+    "frames": 130,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_2856",
+    "shard": 5,
+    "raw_key": "2856",
+    "transcript": "question",
+    "lemma": "ask",
+    "frames": 109,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_3002",
+    "shard": 5,
+    "raw_key": "3002",
+    "transcript": "asks 1",
+    "lemma": "ask",
+    "frames": 194,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_3089",
+    "shard": 5,
+    "raw_key": "3089",
+    "transcript": "asks 2",
+    "lemma": "ask",
+    "frames": 170,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_3029",
+    "shard": 5,
+    "raw_key": "3029",
+    "transcript": "evil",
+    "lemma": "bad",
+    "frames": 122,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_48",
+    "shard": 6,
+    "raw_key": "48",
+    "transcript": "bad",
+    "lemma": "bad",
+    "frames": 124,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_482",
+    "shard": 6,
+    "raw_key": "482",
+    "transcript": "evil (1)",
+    "lemma": "bad",
+    "frames": 170,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s7_927",
+    "shard": 7,
+    "raw_key": "927",
+    "transcript": "wrong",
+    "lemma": "bad",
+    "frames": 92,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_1221",
+    "shard": 1,
+    "raw_key": "1221",
+    "transcript": "trust (2)",
+    "lemma": "believe",
+    "frames": 83,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_1257",
+    "shard": 1,
+    "raw_key": "1257",
+    "transcript": "faith (2)",
+    "lemma": "believe",
+    "frames": 112,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_1372",
+    "shard": 1,
+    "raw_key": "1372",
+    "transcript": "believe",
+    "lemma": "believe",
+    "frames": 114,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s2_1460",
+    "shard": 2,
+    "raw_key": "1460",
+    "transcript": "believed",
+    "lemma": "believe",
+    "frames": 124,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_2032",
+    "shard": 3,
+    "raw_key": "2032",
+    "transcript": "trust",
+    "lemma": "believe",
+    "frames": 136,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s7_822",
+    "shard": 7,
+    "raw_key": "822",
+    "transcript": "faith",
+    "lemma": "believe",
+    "frames": 121,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_1914",
+    "shard": 3,
+    "raw_key": "1914",
+    "transcript": "big",
+    "lemma": "big",
+    "frames": 105,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s7_814",
+    "shard": 7,
+    "raw_key": "814",
+    "transcript": "large",
+    "lemma": "big",
+    "frames": 103,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_103",
+    "shard": 1,
+    "raw_key": "103",
+    "transcript": "boat",
+    "lemma": "boat",
+    "frames": 120,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_2100",
+    "shard": 3,
+    "raw_key": "2100",
+    "transcript": "ship",
+    "lemma": "boat",
+    "frames": 124,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_2181",
+    "shard": 3,
+    "raw_key": "2181",
+    "transcript": "book",
+    "lemma": "book",
+    "frames": 141,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_578",
+    "shard": 6,
+    "raw_key": "578",
+    "transcript": "books",
+    "lemma": "book",
+    "frames": 130,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s4_2650",
+    "shard": 4,
+    "raw_key": "2650",
+    "transcript": "brother",
+    "lemma": "brother",
+    "frames": 114,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_2747",
+    "shard": 5,
+    "raw_key": "2747",
+    "transcript": "brothers",
+    "lemma": "brother",
+    "frames": 149,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_223",
+    "shard": 3,
+    "raw_key": "223",
+    "transcript": "call",
+    "lemma": "call",
+    "frames": 110,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_432",
+    "shard": 6,
+    "raw_key": "432",
+    "transcript": "calling 2",
+    "lemma": "call",
+    "frames": 127,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_719",
+    "shard": 6,
+    "raw_key": "719",
+    "transcript": "calling 1",
+    "lemma": "call",
+    "frames": 125,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_2124",
+    "shard": 3,
+    "raw_key": "2124",
+    "transcript": "daughter (2)",
+    "lemma": "child",
+    "frames": 105,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_2300",
+    "shard": 3,
+    "raw_key": "2300",
+    "transcript": "son (2)",
+    "lemma": "child",
+    "frames": 99,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s4_2498",
+    "shard": 4,
+    "raw_key": "2498",
+    "transcript": "son",
+    "lemma": "child",
+    "frames": 146,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_2772",
+    "shard": 5,
+    "raw_key": "2772",
+    "transcript": "daughter",
+    "lemma": "child",
+    "frames": 126,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_320",
+    "shard": 6,
+    "raw_key": "320",
+    "transcript": "child",
+    "lemma": "child",
+    "frames": 97,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_535",
+    "shard": 6,
+    "raw_key": "535",
+    "transcript": "children",
+    "lemma": "child",
+    "frames": 102,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_1331",
+    "shard": 1,
+    "raw_key": "1331",
+    "transcript": "town (2)",
+    "lemma": "city",
+    "frames": 122,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s2_1514",
+    "shard": 2,
+    "raw_key": "1514",
+    "transcript": "village",
+    "lemma": "city",
+    "frames": 104,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_2259",
+    "shard": 3,
+    "raw_key": "2259",
+    "transcript": "town (1)",
+    "lemma": "city",
+    "frames": 107,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_2298",
+    "shard": 3,
+    "raw_key": "2298",
+    "transcript": "city",
+    "lemma": "city",
+    "frames": 225,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s4_2427",
+    "shard": 4,
+    "raw_key": "2427",
+    "transcript": "clean",
+    "lemma": "clean",
+    "frames": 99,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s4_2595",
+    "shard": 4,
+    "raw_key": "2595",
+    "transcript": "wash",
+    "lemma": "clean",
+    "frames": 164,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_2285",
+    "shard": 3,
+    "raw_key": "2285",
+    "transcript": "closed",
+    "lemma": "close",
+    "frames": 140,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_3104",
+    "shard": 5,
+    "raw_key": "3104",
+    "transcript": "close",
+    "lemma": "close",
+    "frames": 193,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s2_1752",
+    "shard": 2,
+    "raw_key": "1752",
+    "transcript": "came",
+    "lemma": "come",
+    "frames": 131,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_2089",
+    "shard": 3,
+    "raw_key": "2089",
+    "transcript": "comes 2",
+    "lemma": "come",
+    "frames": 128,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_2186",
+    "shard": 3,
+    "raw_key": "2186",
+    "transcript": "comes 1",
+    "lemma": "come",
+    "frames": 126,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s4_2377",
+    "shard": 4,
+    "raw_key": "2377",
+    "transcript": "come",
+    "lemma": "come",
+    "frames": 106,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_3178",
+    "shard": 6,
+    "raw_key": "3178",
+    "transcript": "coming 1",
+    "lemma": "come",
+    "frames": 115,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_359",
+    "shard": 6,
+    "raw_key": "359",
+    "transcript": "coming 3",
+    "lemma": "come",
+    "frames": 108,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_457",
+    "shard": 6,
+    "raw_key": "457",
+    "transcript": "coming 2",
+    "lemma": "come",
+    "frames": 126,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_1160",
+    "shard": 1,
+    "raw_key": "1160",
+    "transcript": "drink",
+    "lemma": "drink",
+    "frames": 143,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_1200",
+    "shard": 1,
+    "raw_key": "1200",
+    "transcript": "drinks 5",
+    "lemma": "drink",
+    "frames": 100,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s2_1681",
+    "shard": 2,
+    "raw_key": "1681",
+    "transcript": "drinks 3",
+    "lemma": "drink",
+    "frames": 128,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s2_1769",
+    "shard": 2,
+    "raw_key": "1769",
+    "transcript": "drinks 1",
+    "lemma": "drink",
+    "frames": 103,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_1920",
+    "shard": 3,
+    "raw_key": "1920",
+    "transcript": "drinking 2",
+    "lemma": "drink",
+    "frames": 92,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_2824",
+    "shard": 5,
+    "raw_key": "2824",
+    "transcript": "drinks 2",
+    "lemma": "drink",
+    "frames": 146,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_2991",
+    "shard": 5,
+    "raw_key": "2991",
+    "transcript": "drinks 4",
+    "lemma": "drink",
+    "frames": 92,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_349",
+    "shard": 6,
+    "raw_key": "349",
+    "transcript": "drinking 1",
+    "lemma": "drink",
+    "frames": 112,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_410",
+    "shard": 6,
+    "raw_key": "410",
+    "transcript": "drank",
+    "lemma": "drink",
+    "frames": 116,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s2_1709",
+    "shard": 2,
+    "raw_key": "1709",
+    "transcript": "eating",
+    "lemma": "eat",
+    "frames": 104,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_2122",
+    "shard": 3,
+    "raw_key": "2122",
+    "transcript": "ate",
+    "lemma": "eat",
+    "frames": 103,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s4_2333",
+    "shard": 4,
+    "raw_key": "2333",
+    "transcript": "eats 1",
+    "lemma": "eat",
+    "frames": 93,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_59",
+    "shard": 6,
+    "raw_key": "59",
+    "transcript": "eat",
+    "lemma": "eat",
+    "frames": 111,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_642",
+    "shard": 6,
+    "raw_key": "642",
+    "transcript": "eats 2",
+    "lemma": "eat",
+    "frames": 118,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_1342",
+    "shard": 1,
+    "raw_key": "1342",
+    "transcript": "families (1)",
+    "lemma": "family",
+    "frames": 150,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_2286",
+    "shard": 3,
+    "raw_key": "2286",
+    "transcript": "family (1)",
+    "lemma": "family",
+    "frames": 118,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_2748",
+    "shard": 5,
+    "raw_key": "2748",
+    "transcript": "family (3)",
+    "lemma": "family",
+    "frames": 133,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_623",
+    "shard": 6,
+    "raw_key": "623",
+    "transcript": "families (2)",
+    "lemma": "family",
+    "frames": 142,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_653",
+    "shard": 6,
+    "raw_key": "653",
+    "transcript": "family (2)",
+    "lemma": "family",
+    "frames": 117,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_1320",
+    "shard": 1,
+    "raw_key": "1320",
+    "transcript": "fathers 1",
+    "lemma": "father",
+    "frames": 99,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s4_2490",
+    "shard": 4,
+    "raw_key": "2490",
+    "transcript": "fathers 2",
+    "lemma": "father",
+    "frames": 89,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_3035",
+    "shard": 5,
+    "raw_key": "3035",
+    "transcript": "father\u2019s",
+    "lemma": "father",
+    "frames": 90,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_3169",
+    "shard": 5,
+    "raw_key": "3169",
+    "transcript": "father",
+    "lemma": "father",
+    "frames": 123,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_1024",
+    "shard": 1,
+    "raw_key": "1024",
+    "transcript": "feels",
+    "lemma": "feel",
+    "frames": 99,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s2_1815",
+    "shard": 2,
+    "raw_key": "1815",
+    "transcript": "feel",
+    "lemma": "feel",
+    "frames": 110,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_1013",
+    "shard": 1,
+    "raw_key": "1013",
+    "transcript": "search (2)",
+    "lemma": "find",
+    "frames": 110,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_106",
+    "shard": 1,
+    "raw_key": "106",
+    "transcript": "found",
+    "lemma": "find",
+    "frames": 119,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_2953",
+    "shard": 5,
+    "raw_key": "2953",
+    "transcript": "search (1)",
+    "lemma": "find",
+    "frames": 124,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s7_749",
+    "shard": 7,
+    "raw_key": "749",
+    "transcript": "find",
+    "lemma": "find",
+    "frames": 149,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_1241",
+    "shard": 1,
+    "raw_key": "1241",
+    "transcript": "finish",
+    "lemma": "finish",
+    "frames": 113,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s2_1500",
+    "shard": 2,
+    "raw_key": "1500",
+    "transcript": "end",
+    "lemma": "finish",
+    "frames": 104,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s2_1826",
+    "shard": 2,
+    "raw_key": "1826",
+    "transcript": "food",
+    "lemma": "food",
+    "frames": 136,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_2246",
+    "shard": 3,
+    "raw_key": "2246",
+    "transcript": "bread",
+    "lemma": "food",
+    "frames": 125,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s4_2510",
+    "shard": 4,
+    "raw_key": "2510",
+    "transcript": "friend",
+    "lemma": "friend",
+    "frames": 97,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_2791",
+    "shard": 5,
+    "raw_key": "2791",
+    "transcript": "friendship",
+    "lemma": "friend",
+    "frames": 116,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_3034",
+    "shard": 5,
+    "raw_key": "3034",
+    "transcript": "friends",
+    "lemma": "friend",
+    "frames": 118,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_304",
+    "shard": 5,
+    "raw_key": "304",
+    "transcript": "gave",
+    "lemma": "give",
+    "frames": 125,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_397",
+    "shard": 6,
+    "raw_key": "397",
+    "transcript": "give",
+    "lemma": "give",
+    "frames": 120,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_1067",
+    "shard": 1,
+    "raw_key": "1067",
+    "transcript": "go",
+    "lemma": "go",
+    "frames": 107,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s2_1462",
+    "shard": 2,
+    "raw_key": "1462",
+    "transcript": "went",
+    "lemma": "go",
+    "frames": 104,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_1052",
+    "shard": 1,
+    "raw_key": "1052",
+    "transcript": "good",
+    "lemma": "good",
+    "frames": 109,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_1074",
+    "shard": 1,
+    "raw_key": "1074",
+    "transcript": "good (1)",
+    "lemma": "good",
+    "frames": 110,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s2_1530",
+    "shard": 2,
+    "raw_key": "1530",
+    "transcript": "good (2)",
+    "lemma": "good",
+    "frames": 121,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s2_1790",
+    "shard": 2,
+    "raw_key": "1790",
+    "transcript": "better",
+    "lemma": "good",
+    "frames": 144,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_2248",
+    "shard": 3,
+    "raw_key": "2248",
+    "transcript": "best",
+    "lemma": "good",
+    "frames": 117,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_3007",
+    "shard": 5,
+    "raw_key": "3007",
+    "transcript": "good 2",
+    "lemma": "good",
+    "frames": 221,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_2054",
+    "shard": 3,
+    "raw_key": "2054",
+    "transcript": "joy",
+    "lemma": "happy",
+    "frames": 128,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_366",
+    "shard": 6,
+    "raw_key": "366",
+    "transcript": "glad",
+    "lemma": "happy",
+    "frames": 127,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s7_919",
+    "shard": 7,
+    "raw_key": "919",
+    "transcript": "happy",
+    "lemma": "happy",
+    "frames": 107,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_368",
+    "shard": 6,
+    "raw_key": "368",
+    "transcript": "he",
+    "lemma": "he",
+    "frames": 117,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_1026",
+    "shard": 1,
+    "raw_key": "1026",
+    "transcript": "hear",
+    "lemma": "hear",
+    "frames": 105,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_1314",
+    "shard": 1,
+    "raw_key": "1314",
+    "transcript": "heard",
+    "lemma": "hear",
+    "frames": 144,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_1375",
+    "shard": 1,
+    "raw_key": "1375",
+    "transcript": "heard (2)",
+    "lemma": "hear",
+    "frames": 139,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_1419",
+    "shard": 1,
+    "raw_key": "1419",
+    "transcript": "listen",
+    "lemma": "hear",
+    "frames": 108,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_10",
+    "shard": 1,
+    "raw_key": "10",
+    "transcript": "help (2)",
+    "lemma": "help",
+    "frames": 141,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_1921",
+    "shard": 3,
+    "raw_key": "1921",
+    "transcript": "help",
+    "lemma": "help",
+    "frames": 107,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s4_2630",
+    "shard": 4,
+    "raw_key": "2630",
+    "transcript": "helped",
+    "lemma": "help",
+    "frames": 131,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_442",
+    "shard": 6,
+    "raw_key": "442",
+    "transcript": "helper",
+    "lemma": "help",
+    "frames": 188,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_587",
+    "shard": 6,
+    "raw_key": "587",
+    "transcript": "help (1)",
+    "lemma": "help",
+    "frames": 138,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_2014",
+    "shard": 3,
+    "raw_key": "2014",
+    "transcript": "hoped",
+    "lemma": "hope",
+    "frames": 121,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_3000",
+    "shard": 5,
+    "raw_key": "3000",
+    "transcript": "hope",
+    "lemma": "hope",
+    "frames": 101,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s4_2390",
+    "shard": 4,
+    "raw_key": "2390",
+    "transcript": "how",
+    "lemma": "how",
+    "frames": 103,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s4_2653",
+    "shard": 4,
+    "raw_key": "2653",
+    "transcript": "i",
+    "lemma": "i",
+    "frames": 105,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s4_2396",
+    "shard": 4,
+    "raw_key": "2396",
+    "transcript": "kept",
+    "lemma": "keep",
+    "frames": 109,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s4_2677",
+    "shard": 4,
+    "raw_key": "2677",
+    "transcript": "keep",
+    "lemma": "keep",
+    "frames": 108,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_1424",
+    "shard": 1,
+    "raw_key": "1424",
+    "transcript": "queen",
+    "lemma": "king",
+    "frames": 128,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s2_1862",
+    "shard": 2,
+    "raw_key": "1862",
+    "transcript": "king",
+    "lemma": "king",
+    "frames": 122,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_1939",
+    "shard": 3,
+    "raw_key": "1939",
+    "transcript": "understood",
+    "lemma": "know",
+    "frames": 96,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_364",
+    "shard": 6,
+    "raw_key": "364",
+    "transcript": "knew",
+    "lemma": "know",
+    "frames": 134,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_608",
+    "shard": 6,
+    "raw_key": "608",
+    "transcript": "know",
+    "lemma": "know",
+    "frames": 119,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s7_831",
+    "shard": 7,
+    "raw_key": "831",
+    "transcript": "understand",
+    "lemma": "know",
+    "frames": 104,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s2_1773",
+    "shard": 2,
+    "raw_key": "1773",
+    "transcript": "learn (1)",
+    "lemma": "learn",
+    "frames": 106,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s4_2604",
+    "shard": 4,
+    "raw_key": "2604",
+    "transcript": "learn (2)",
+    "lemma": "learn",
+    "frames": 126,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_330",
+    "shard": 6,
+    "raw_key": "330",
+    "transcript": "learned",
+    "lemma": "learn",
+    "frames": 139,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s4_2577",
+    "shard": 4,
+    "raw_key": "2577",
+    "transcript": "leave",
+    "lemma": "leave",
+    "frames": 113,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_3062",
+    "shard": 5,
+    "raw_key": "3062",
+    "transcript": "live",
+    "lemma": "life",
+    "frames": 83,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_565",
+    "shard": 6,
+    "raw_key": "565",
+    "transcript": "life",
+    "lemma": "life",
+    "frames": 110,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_1246",
+    "shard": 1,
+    "raw_key": "1246",
+    "transcript": "sun",
+    "lemma": "light",
+    "frames": 117,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_1897",
+    "shard": 3,
+    "raw_key": "1897",
+    "transcript": "star",
+    "lemma": "light",
+    "frames": 120,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s4_2484",
+    "shard": 4,
+    "raw_key": "2484",
+    "transcript": "love",
+    "lemma": "love",
+    "frames": 95,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s4_2726",
+    "shard": 4,
+    "raw_key": "2726",
+    "transcript": "loved",
+    "lemma": "love",
+    "frames": 106,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s4_248",
+    "shard": 4,
+    "raw_key": "248",
+    "transcript": "men",
+    "lemma": "man",
+    "frames": 130,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s2_1726",
+    "shard": 2,
+    "raw_key": "1726",
+    "transcript": "together",
+    "lemma": "meet",
+    "frames": 142,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_2109",
+    "shard": 3,
+    "raw_key": "2109",
+    "transcript": "meet",
+    "lemma": "meet",
+    "frames": 119,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_1017",
+    "shard": 1,
+    "raw_key": "1017",
+    "transcript": "pay",
+    "lemma": "money",
+    "frames": 110,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s2_1615",
+    "shard": 2,
+    "raw_key": "1615",
+    "transcript": "money",
+    "lemma": "money",
+    "frames": 98,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_382",
+    "shard": 6,
+    "raw_key": "382",
+    "transcript": "buy",
+    "lemma": "money",
+    "frames": 95,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_1146",
+    "shard": 1,
+    "raw_key": "1146",
+    "transcript": "mothers",
+    "lemma": "mother",
+    "frames": 163,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_3060",
+    "shard": 5,
+    "raw_key": "3060",
+    "transcript": "mother",
+    "lemma": "mother",
+    "frames": 128,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_2312",
+    "shard": 3,
+    "raw_key": "2312",
+    "transcript": "names",
+    "lemma": "name",
+    "frames": 131,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s4_2339",
+    "shard": 4,
+    "raw_key": "2339",
+    "transcript": "called",
+    "lemma": "name",
+    "frames": 120,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_2987",
+    "shard": 5,
+    "raw_key": "2987",
+    "transcript": "name",
+    "lemma": "name",
+    "frames": 118,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_475",
+    "shard": 6,
+    "raw_key": "475",
+    "transcript": "name (2)",
+    "lemma": "name",
+    "frames": 120,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s2_1834",
+    "shard": 2,
+    "raw_key": "1834",
+    "transcript": "new",
+    "lemma": "new",
+    "frames": 111,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_450",
+    "shard": 6,
+    "raw_key": "450",
+    "transcript": "young",
+    "lemma": "new",
+    "frames": 92,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_113",
+    "shard": 1,
+    "raw_key": "113",
+    "transcript": "never (1)",
+    "lemma": "no",
+    "frames": 128,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s2_1482",
+    "shard": 2,
+    "raw_key": "1482",
+    "transcript": "not",
+    "lemma": "no",
+    "frames": 102,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_1996",
+    "shard": 3,
+    "raw_key": "1996",
+    "transcript": "never (2)",
+    "lemma": "no",
+    "frames": 127,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s2_154",
+    "shard": 2,
+    "raw_key": "154",
+    "transcript": "old (1)",
+    "lemma": "old",
+    "frames": 126,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_2126",
+    "shard": 3,
+    "raw_key": "2126",
+    "transcript": "old (2)",
+    "lemma": "old",
+    "frames": 140,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s2_1459",
+    "shard": 2,
+    "raw_key": "1459",
+    "transcript": "door",
+    "lemma": "open",
+    "frames": 110,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s7_898",
+    "shard": 7,
+    "raw_key": "898",
+    "transcript": "open",
+    "lemma": "open",
+    "frames": 177,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_1083",
+    "shard": 1,
+    "raw_key": "1083",
+    "transcript": "peace (1)",
+    "lemma": "peace",
+    "frames": 120,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_2187",
+    "shard": 3,
+    "raw_key": "2187",
+    "transcript": "peace",
+    "lemma": "peace",
+    "frames": 104,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s7_731",
+    "shard": 7,
+    "raw_key": "731",
+    "transcript": "calm",
+    "lemma": "peace",
+    "frames": 104,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_1218",
+    "shard": 1,
+    "raw_key": "1218",
+    "transcript": "person",
+    "lemma": "people",
+    "frames": 94,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_1313",
+    "shard": 1,
+    "raw_key": "1313",
+    "transcript": "people",
+    "lemma": "people",
+    "frames": 126,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_1935",
+    "shard": 3,
+    "raw_key": "1935",
+    "transcript": "crowd",
+    "lemma": "people",
+    "frames": 146,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_1014",
+    "shard": 1,
+    "raw_key": "1014",
+    "transcript": "beg",
+    "lemma": "please",
+    "frames": 122,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s7_824",
+    "shard": 7,
+    "raw_key": "824",
+    "transcript": "mercy",
+    "lemma": "please",
+    "frames": 132,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_3132",
+    "shard": 5,
+    "raw_key": "3132",
+    "transcript": "read",
+    "lemma": "read",
+    "frames": 116,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_293",
+    "shard": 5,
+    "raw_key": "293",
+    "transcript": "ran",
+    "lemma": "run",
+    "frames": 117,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s7_950",
+    "shard": 7,
+    "raw_key": "950",
+    "transcript": "run",
+    "lemma": "run",
+    "frames": 128,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_1960",
+    "shard": 3,
+    "raw_key": "1960",
+    "transcript": "cry",
+    "lemma": "sad",
+    "frames": 156,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_2075",
+    "shard": 3,
+    "raw_key": "2075",
+    "transcript": "sorrow",
+    "lemma": "sad",
+    "frames": 160,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s4_2431",
+    "shard": 4,
+    "raw_key": "2431",
+    "transcript": "sad",
+    "lemma": "sad",
+    "frames": 112,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_2833",
+    "shard": 5,
+    "raw_key": "2833",
+    "transcript": "weep",
+    "lemma": "sad",
+    "frames": 116,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s2_1824",
+    "shard": 2,
+    "raw_key": "1824",
+    "transcript": "saw",
+    "lemma": "see",
+    "frames": 103,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_2083",
+    "shard": 3,
+    "raw_key": "2083",
+    "transcript": "watch",
+    "lemma": "see",
+    "frames": 92,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s4_2448",
+    "shard": 4,
+    "raw_key": "2448",
+    "transcript": "see",
+    "lemma": "see",
+    "frames": 94,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_1061",
+    "shard": 1,
+    "raw_key": "1061",
+    "transcript": "sent",
+    "lemma": "send",
+    "frames": 112,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_643",
+    "shard": 6,
+    "raw_key": "643",
+    "transcript": "send",
+    "lemma": "send",
+    "frames": 104,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_1016",
+    "shard": 1,
+    "raw_key": "1016",
+    "transcript": "she",
+    "lemma": "she",
+    "frames": 109,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_1994",
+    "shard": 3,
+    "raw_key": "1994",
+    "transcript": "her",
+    "lemma": "she",
+    "frames": 114,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s4_2394",
+    "shard": 4,
+    "raw_key": "2394",
+    "transcript": "show",
+    "lemma": "show",
+    "frames": 100,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s7_945",
+    "shard": 7,
+    "raw_key": "945",
+    "transcript": "showed",
+    "lemma": "show",
+    "frames": 99,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s2_1590",
+    "shard": 2,
+    "raw_key": "1590",
+    "transcript": "medicine",
+    "lemma": "sick",
+    "frames": 92,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_2041",
+    "shard": 3,
+    "raw_key": "2041",
+    "transcript": "doctor",
+    "lemma": "sick",
+    "frames": 114,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_2174",
+    "shard": 3,
+    "raw_key": "2174",
+    "transcript": "healed",
+    "lemma": "sick",
+    "frames": 132,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s4_2342",
+    "shard": 4,
+    "raw_key": "2342",
+    "transcript": "heal",
+    "lemma": "sick",
+    "frames": 117,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_2887",
+    "shard": 5,
+    "raw_key": "2887",
+    "transcript": "sick",
+    "lemma": "sick",
+    "frames": 104,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_3022",
+    "shard": 5,
+    "raw_key": "3022",
+    "transcript": "pain (2)",
+    "lemma": "sick",
+    "frames": 99,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_3197",
+    "shard": 6,
+    "raw_key": "3197",
+    "transcript": "pain (1)",
+    "lemma": "sick",
+    "frames": 117,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s2_1844",
+    "shard": 2,
+    "raw_key": "1844",
+    "transcript": "sisters",
+    "lemma": "sister",
+    "frames": 130,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s7_902",
+    "shard": 7,
+    "raw_key": "902",
+    "transcript": "sleep",
+    "lemma": "sleep",
+    "frames": 112,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s2_1617",
+    "shard": 2,
+    "raw_key": "1617",
+    "transcript": "small (2)",
+    "lemma": "small",
+    "frames": 95,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_1922",
+    "shard": 3,
+    "raw_key": "1922",
+    "transcript": "small (1)",
+    "lemma": "small",
+    "frames": 110,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_1890",
+    "shard": 3,
+    "raw_key": "1890",
+    "transcript": "forgive",
+    "lemma": "sorry",
+    "frames": 109,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_49",
+    "shard": 6,
+    "raw_key": "49",
+    "transcript": "sorry",
+    "lemma": "sorry",
+    "frames": 112,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s7_879",
+    "shard": 7,
+    "raw_key": "879",
+    "transcript": "forgave",
+    "lemma": "sorry",
+    "frames": 128,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_134",
+    "shard": 1,
+    "raw_key": "134",
+    "transcript": "said",
+    "lemma": "speak",
+    "frames": 118,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s2_1478",
+    "shard": 2,
+    "raw_key": "1478",
+    "transcript": "talk (3)",
+    "lemma": "speak",
+    "frames": 120,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s4_2632",
+    "shard": 4,
+    "raw_key": "2632",
+    "transcript": "talk (1)",
+    "lemma": "speak",
+    "frames": 110,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_2842",
+    "shard": 5,
+    "raw_key": "2842",
+    "transcript": "spoke",
+    "lemma": "speak",
+    "frames": 122,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_361",
+    "shard": 6,
+    "raw_key": "361",
+    "transcript": "talk (2)",
+    "lemma": "speak",
+    "frames": 124,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_411",
+    "shard": 6,
+    "raw_key": "411",
+    "transcript": "speak",
+    "lemma": "speak",
+    "frames": 92,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s2_161",
+    "shard": 2,
+    "raw_key": "161",
+    "transcript": "stood",
+    "lemma": "stand",
+    "frames": 100,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s4_2513",
+    "shard": 4,
+    "raw_key": "2513",
+    "transcript": "stand",
+    "lemma": "stand",
+    "frames": 93,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_1957",
+    "shard": 3,
+    "raw_key": "1957",
+    "transcript": "start (2)",
+    "lemma": "start",
+    "frames": 80,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_2188",
+    "shard": 3,
+    "raw_key": "2188",
+    "transcript": "start",
+    "lemma": "start",
+    "frames": 104,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s7_765",
+    "shard": 7,
+    "raw_key": "765",
+    "transcript": "beginning",
+    "lemma": "start",
+    "frames": 162,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_1086",
+    "shard": 1,
+    "raw_key": "1086",
+    "transcript": "stayed",
+    "lemma": "stay",
+    "frames": 116,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s2_1640",
+    "shard": 2,
+    "raw_key": "1640",
+    "transcript": "stay",
+    "lemma": "stay",
+    "frames": 120,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_204",
+    "shard": 3,
+    "raw_key": "204",
+    "transcript": "stopped",
+    "lemma": "stop",
+    "frames": 106,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_2059",
+    "shard": 3,
+    "raw_key": "2059",
+    "transcript": "stop",
+    "lemma": "stop",
+    "frames": 102,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s4_2412",
+    "shard": 4,
+    "raw_key": "2412",
+    "transcript": "strong",
+    "lemma": "strong",
+    "frames": 104,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_422",
+    "shard": 6,
+    "raw_key": "422",
+    "transcript": "power",
+    "lemma": "strong",
+    "frames": 143,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_492",
+    "shard": 6,
+    "raw_key": "492",
+    "transcript": "strength",
+    "lemma": "strong",
+    "frames": 119,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_726",
+    "shard": 6,
+    "raw_key": "726",
+    "transcript": "take",
+    "lemma": "take",
+    "frames": 104,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_1195",
+    "shard": 1,
+    "raw_key": "1195",
+    "transcript": "teacher (2)",
+    "lemma": "teach",
+    "frames": 108,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_1879",
+    "shard": 3,
+    "raw_key": "1879",
+    "transcript": "teacher",
+    "lemma": "teach",
+    "frames": 128,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_362",
+    "shard": 6,
+    "raw_key": "362",
+    "transcript": "taught",
+    "lemma": "teach",
+    "frames": 124,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s7_872",
+    "shard": 7,
+    "raw_key": "872",
+    "transcript": "teacher (1)",
+    "lemma": "teach",
+    "frames": 110,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_2231",
+    "shard": 3,
+    "raw_key": "2231",
+    "transcript": "tell (2)",
+    "lemma": "tell",
+    "frames": 110,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s4_2361",
+    "shard": 4,
+    "raw_key": "2361",
+    "transcript": "tell (1)",
+    "lemma": "tell",
+    "frames": 112,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_1929",
+    "shard": 3,
+    "raw_key": "1929",
+    "transcript": "praise",
+    "lemma": "thank",
+    "frames": 113,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_3038",
+    "shard": 5,
+    "raw_key": "3038",
+    "transcript": "thank",
+    "lemma": "thank",
+    "frames": 86,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_2798",
+    "shard": 5,
+    "raw_key": "2798",
+    "transcript": "thought",
+    "lemma": "think",
+    "frames": 110,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_3",
+    "shard": 5,
+    "raw_key": "3",
+    "transcript": "think",
+    "lemma": "think",
+    "frames": 106,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s2_1624",
+    "shard": 2,
+    "raw_key": "1624",
+    "transcript": "day (2)",
+    "lemma": "time",
+    "frames": 124,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s4_2531",
+    "shard": 4,
+    "raw_key": "2531",
+    "transcript": "day (1)",
+    "lemma": "time",
+    "frames": 125,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s4_2664",
+    "shard": 4,
+    "raw_key": "2664",
+    "transcript": "days (1)",
+    "lemma": "time",
+    "frames": 182,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s4_2697",
+    "shard": 4,
+    "raw_key": "2697",
+    "transcript": "night",
+    "lemma": "time",
+    "frames": 108,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_708",
+    "shard": 6,
+    "raw_key": "708",
+    "transcript": "today",
+    "lemma": "time",
+    "frames": 94,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s7_835",
+    "shard": 7,
+    "raw_key": "835",
+    "transcript": "morning",
+    "lemma": "time",
+    "frames": 111,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s7_986",
+    "shard": 7,
+    "raw_key": "986",
+    "transcript": "days (2)",
+    "lemma": "time",
+    "frames": 191,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_225",
+    "shard": 3,
+    "raw_key": "225",
+    "transcript": "waited",
+    "lemma": "wait",
+    "frames": 110,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_579",
+    "shard": 6,
+    "raw_key": "579",
+    "transcript": "wait",
+    "lemma": "wait",
+    "frames": 114,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_2202",
+    "shard": 3,
+    "raw_key": "2202",
+    "transcript": "walked",
+    "lemma": "walk",
+    "frames": 120,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_2813",
+    "shard": 5,
+    "raw_key": "2813",
+    "transcript": "walk",
+    "lemma": "walk",
+    "frames": 99,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s1_1068",
+    "shard": 1,
+    "raw_key": "1068",
+    "transcript": "need (1)",
+    "lemma": "want",
+    "frames": 110,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s2_1741",
+    "shard": 2,
+    "raw_key": "1741",
+    "transcript": "need (2)",
+    "lemma": "want",
+    "frames": 126,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_2006",
+    "shard": 3,
+    "raw_key": "2006",
+    "transcript": "needed",
+    "lemma": "want",
+    "frames": 128,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_215",
+    "shard": 3,
+    "raw_key": "215",
+    "transcript": "wanted",
+    "lemma": "want",
+    "frames": 108,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_2942",
+    "shard": 5,
+    "raw_key": "2942",
+    "transcript": "want",
+    "lemma": "want",
+    "frames": 106,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s2_1581",
+    "shard": 2,
+    "raw_key": "1581",
+    "transcript": "water (1)",
+    "lemma": "water",
+    "frames": 90,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_554",
+    "shard": 6,
+    "raw_key": "554",
+    "transcript": "water (2)",
+    "lemma": "water",
+    "frames": 87,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s7_787",
+    "shard": 7,
+    "raw_key": "787",
+    "transcript": "weak",
+    "lemma": "weak",
+    "frames": 103,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_3084",
+    "shard": 5,
+    "raw_key": "3084",
+    "transcript": "what",
+    "lemma": "what",
+    "frames": 147,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_605",
+    "shard": 6,
+    "raw_key": "605",
+    "transcript": "when",
+    "lemma": "when",
+    "frames": 98,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_2811",
+    "shard": 5,
+    "raw_key": "2811",
+    "transcript": "where",
+    "lemma": "where",
+    "frames": 99,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s7_93",
+    "shard": 7,
+    "raw_key": "93",
+    "transcript": "who",
+    "lemma": "who",
+    "frames": 115,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_43",
+    "shard": 6,
+    "raw_key": "43",
+    "transcript": "why",
+    "lemma": "why",
+    "frames": 123,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s4_2667",
+    "shard": 4,
+    "raw_key": "2667",
+    "transcript": "worked (2)",
+    "lemma": "work",
+    "frames": 104,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_2911",
+    "shard": 5,
+    "raw_key": "2911",
+    "transcript": "worked",
+    "lemma": "work",
+    "frames": 405,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_3147",
+    "shard": 5,
+    "raw_key": "3147",
+    "transcript": "work (2)",
+    "lemma": "work",
+    "frames": 104,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s5_3176",
+    "shard": 5,
+    "raw_key": "3176",
+    "transcript": "worked (1)",
+    "lemma": "work",
+    "frames": 110,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_567",
+    "shard": 6,
+    "raw_key": "567",
+    "transcript": "work (1)",
+    "lemma": "work",
+    "frames": 97,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_206",
+    "shard": 3,
+    "raw_key": "206",
+    "transcript": "write",
+    "lemma": "write",
+    "frames": 124,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s6_378",
+    "shard": 6,
+    "raw_key": "378",
+    "transcript": "wrote",
+    "lemma": "write",
+    "frames": 108,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_2265",
+    "shard": 3,
+    "raw_key": "2265",
+    "transcript": "yes",
+    "lemma": "yes",
+    "frames": 78,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s3_2140",
+    "shard": 3,
+    "raw_key": "2140",
+    "transcript": "you",
+    "lemma": "you",
+    "frames": 78,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s4_2471",
+    "shard": 4,
+    "raw_key": "2471",
+    "transcript": "your (2)",
+    "lemma": "you",
+    "frames": 88,
+    "fps": 50.0
+  },
+  {
+    "clip_id": "s4_2481",
+    "shard": 4,
+    "raw_key": "2481",
+    "transcript": "your",
+    "lemma": "you",
+    "frames": 82,
+    "fps": 50.0
+  }
+]

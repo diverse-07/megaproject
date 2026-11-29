@@ -1,0 +1,19 @@
+# Dependencies & build artifacts (re-created via npm install / npm run build)
+web/node_modules/
+web/dist/
+web/.vitest/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment & OS files
+.env
+.env.local
+.DS_Store
+Thumbs.db
+desktop.ini
