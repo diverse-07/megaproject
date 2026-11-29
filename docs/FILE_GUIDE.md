@@ -7,6 +7,8 @@ Every file in this repository has a focused responsibility. Below is a complete 
 ## Root & Documentation
 
 - [README.md](file:///C:/Users/Harsh/.gemini/antigravity/scratch/signbridge/README.md) — Project overview, Mermaid pipeline diagram, model metrics table, quickstart, and shortcuts.
+- [START_SIGNBRIDGE.bat](file:///C:/Users/Harsh/.gemini/antigravity/scratch/signbridge/START_SIGNBRIDGE.bat) — Windows 1-double-click launcher that starts SignBridge at `http://127.0.0.1:4174/` and opens your browser.
+- [RUN_ALL_TESTS.bat](file:///C:/Users/Harsh/.gemini/antigravity/scratch/signbridge/RUN_ALL_TESTS.bat) — Runs Python ML tests, `tsc --noEmit`, Vitest unit tests, and `vite build`.
 - [docs/HOW_IT_WORKS_PLAIN_ENGLISH.md](file:///C:/Users/Harsh/.gemini/antigravity/scratch/signbridge/docs/HOW_IT_WORKS_PLAIN_ENGLISH.md) — Plain-English explanation without technical jargon.
 - [docs/ARCHITECTURE_AND_ML.md](file:///C:/Users/Harsh/.gemini/antigravity/scratch/signbridge/docs/ARCHITECTURE_AND_ML.md) — Mathematical & deep learning engineering reference.
 - [docs/FILE_GUIDE.md](file:///C:/Users/Harsh/.gemini/antigravity/scratch/signbridge/docs/FILE_GUIDE.md) — This file-by-file map.

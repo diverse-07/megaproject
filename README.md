@@ -65,7 +65,13 @@ flowchart LR
 
 ## Quick Start (Run Locally on Your Laptop)
 
-### 1. Start the Web App (Recommended: Node.js 20+)
+### Option 1: One Double-Click (Windows)
+
+Double-click **[START_SIGNBRIDGE.bat](START_SIGNBRIDGE.bat)** inside the project folder. It checks/installs dependencies if needed, launches the local server on **`http://127.0.0.1:4174/`**, and opens your browser automatically.
+
+To run all Python ML + TypeScript + Vitest + production build checks anytime, double-click **[RUN_ALL_TESTS.bat](RUN_ALL_TESTS.bat)**.
+
+### Option 2: Terminal Commands (Windows / Mac / Linux, Node.js 20+)
 
 ```bash
 cd web
