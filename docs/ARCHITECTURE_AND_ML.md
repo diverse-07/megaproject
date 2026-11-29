@@ -6,7 +6,7 @@ This document details the mathematical feature representation, neural architectu
 
 ## 1. Camera-Invariant 156-Dim Holistic Feature Representation
 
-Implemented identically in Python ([ml/features.py](file:///C:/Users/Harsh/.gemini/antigravity/scratch/signbridge/ml/features.py)) and TypeScript ([web/src/vision/featureNormalizer.ts](file:///C:/Users/Harsh/.gemini/antigravity/scratch/signbridge/web/src/vision/featureNormalizer.ts)):
+Implemented identically in Python ([ml/features.py](../ml/features.py)) and TypeScript ([web/src/vision/featureNormalizer.ts](../web/src/vision/featureNormalizer.ts)):
 
 Given a single frame from MediaPipe Holistic (`pose[33]`, `leftHand[21]`, `rightHand[21]` in normalized image coordinates):
 
@@ -35,7 +35,7 @@ Sequences are linearly resampled along time to `T = 40` frames, producing tensor
 
 ## 2. Model Ensemble & Training Methodology
 
-### A. Custom Model: `SignBridgeNet` ([ml/model.py](file:///C:/Users/Harsh/.gemini/antigravity/scratch/signbridge/ml/model.py))
+### A. Custom Model: `SignBridgeNet` ([ml/model.py](../ml/model.py))
 
 ```text
 Input (B, 40, 156)
@@ -50,7 +50,7 @@ Input (B, 40, 156)
   └── Linear Classifier Head -> logits (B, 37)
 ```
 
-#### Dataset Harvest & Leakage-Free Validation ([ml/harvest_bridgeconn_isl.py](file:///C:/Users/Harsh/.gemini/antigravity/scratch/signbridge/ml/harvest_bridgeconn_isl.py), [ml/train_signbridge.py](file:///C:/Users/Harsh/.gemini/antigravity/scratch/signbridge/ml/train_signbridge.py))
+#### Dataset Harvest & Leakage-Free Validation ([ml/harvest_bridgeconn_isl.py](../ml/harvest_bridgeconn_isl.py), [ml/train_signbridge.py](../ml/train_signbridge.py))
 - Streamed all 7 shards (`shard_00001-train.tar` – `shard_00007-train.tar`) of **`bridgeconn/sign-dictionary-isl`** (`CC-BY-SA-4.0`) using `pose-format` (`0.15.0`), retaining `.pose-mediapipe.pose` Holistic coordinates strictly matching everyday conversation lemmas (`254` clips saved across `91` lemmas; skipping raw `.mp4` blobs).
 - **Strict Split Hygiene:** Filtered classes to those having $\ge 3$ independent real source recordings (`37` classes, `162` real clips) and performed a stratified **source-clip-level split BEFORE any data augmentation** (`train_ids.isdisjoint(val_ids)` verified via runtime assert).
 - **Train-Only Augmentations:** Temporal speed warp (`0.84x–1.18x`), active-joint Gaussian jitter ($\sigma = 0.018$, exact-zero masking preserved for missing hands), proportional scale jitter (`0.93–1.07`), and `4%` frame dropout — paired with inverse-sqrt class weights, label smoothing (`0.08`), AdamW (`lr=1.4e-3`, `weight_decay=1e-2`), and `CosineAnnealingLR` over `55` epochs.
@@ -62,12 +62,12 @@ Input (B, 40, 156)
 
 ### B. Pretrained Multi-Language Backbones
 
-1. **AI4Bharat `INCLUDE-263` ISL Transformer ([ml/export_include263_onnx.py](file:///C:/Users/Harsh/.gemini/antigravity/scratch/signbridge/ml/export_include263_onnx.py)):**
+1. **AI4Bharat `INCLUDE-263` ISL Transformer ([ml/export_include263_onnx.py](../ml/export_include263_onnx.py)):**
    - Pure-PyTorch re-implementation of `PositionEmbedding` + 2-layer 4-head `BertEncoderLayer` + temporal `max` pooling matching all `40` `state_dict` keys (`strict=True`) of `augs_transformer.pth` (`score = 0.8134`, `263` classes).
    - Exported to `isl_include263.onnx` (`14.71 MB`, PyTorch↔ONNX max diff `3.81e-06`).
    - **Empirical Cross-Dataset Probe:** Evaluated `isl_include263.onnx` on 40 overlapping `bridgeconn` clips (`boat`, `book`, `bad`, `brother`, `child`, etc.): assigning right/left hand channels dynamically (`swap=True` in probe) increased cross-dataset hits (`0/40 -> 2/40` top-1, `4/40 -> 7/40` top-5), demonstrating why camera-invariant `SignBridgeNet` + DTW starter templates are essential for cross-camera robustness rather than relying solely on pixel-space weights.
 
-2. **77-Class ASL CNN+BiLSTM+Attention ([ml/export_asl_onnx.py](file:///C:/Users/Harsh/.gemini/antigravity/scratch/signbridge/ml/export_asl_onnx.py)):**
+2. **77-Class ASL CNN+BiLSTM+Attention ([ml/export_asl_onnx.py](../ml/export_asl_onnx.py)):**
    - Reconstructs `ImprovedASLModel` (`conv_layers` Conv1d `126->128->256` + 2-layer BiLSTM `256` + Bahdanau attention + MLP `512->256->77`) matching `namratha2412/asl-improved-recognition` (`strict=True`, `64.61%` reported val acc, `12.44 MB` ONNX, parity diff `9.54e-06`).
    - Empirical canonical-pose probe confirmed the checkpoint expects wrist-centered coordinates (`open palm` shifted off-origin at `[0.5, 0.5]` misclassified as `'understand'`, whereas wrist-centered open palm cleanly classified `'B'` at `54.7%`). Implemented matching wrist-centered palm scaling in `projectToAsl77Input()`.
 
@@ -82,7 +82,7 @@ Input (B, 40, 156)
 
 ---
 
-## 4. Rule-Based Gloss-to-English Grammar Engine ([grammarEngine.ts](file:///C:/Users/Harsh/.gemini/antigravity/scratch/signbridge/web/src/engine/grammarEngine.ts))
+## 4. Rule-Based Gloss-to-English Grammar Engine ([grammarEngine.ts](../web/src/engine/grammarEngine.ts))
 
 Applies five deterministic transformations informed by ISL linguistic structure (`chetx27/ishaara-isl` rules):
 1. Adjacent duplicate removal + consecutive single-letter fingerspelling merge (`H E L P` → `HELP`).
