@@ -1,6 +1,7 @@
 import { RotateCw, Volume2, X } from 'lucide-react';
 import type { AppSettings } from '../types/sign';
 import type { VoiceOption } from '../engine/speechEngine';
+import { Button, ModalDialog } from './ui/Primitives';
 
 interface ListenerFlipModalProps {
   open: boolean;
@@ -61,19 +62,8 @@ interface SettingsModalProps {
 }
 
 export function SettingsModal({ open, settings, voices, onChange, onClose }: SettingsModalProps) {
-  if (!open) return null;
-
   return (
-    <div className="sb-modal-backdrop" role="dialog" aria-modal="true" aria-label="SignBridge Settings">
-      <div className="sb-modal-card">
-        <div className="sb-card-header">
-          <div className="sb-card-title" style={{ fontSize: '1.1rem' }}>
-            Settings &amp; Preferences
-          </div>
-          <button type="button" className="sb-btn-secondary" onClick={onClose} aria-label="Close Settings">
-            <X size={15} />
-          </button>
-        </div>
+    <ModalDialog open={open} onClose={onClose} title="Settings & Preferences">
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: '14px', marginTop: '8px' }}>
           <label style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', fontSize: '0.9rem' }}>
@@ -163,17 +153,15 @@ export function SettingsModal({ open, settings, voices, onChange, onClose }: Set
         </div>
 
         <div style={{ display: 'flex', justifyContent: 'flex-end', marginTop: '18px' }}>
-          <button type="button" className="sb-btn-primary" onClick={onClose}>
+          <Button variant="primary" onClick={onClose}>
             Done
-          </button>
+          </Button>
         </div>
-      </div>
-    </div>
+    </ModalDialog>
   );
 }
 
 export function ShortcutsModal({ open, onClose }: { open: boolean; onClose: () => void }) {
-  if (!open) return null;
   const rows = [
     ['Space', 'Speak full sentence & save to transcript'],
     ['M', 'Start / stop listening to the other person'],
@@ -184,16 +172,7 @@ export function ShortcutsModal({ open, onClose }: { open: boolean; onClose: () =
   ];
 
   return (
-    <div className="sb-modal-backdrop" role="dialog" aria-modal="true" aria-label="Keyboard Shortcuts">
-      <div className="sb-modal-card">
-        <div className="sb-card-header">
-          <div className="sb-card-title" style={{ fontSize: '1.1rem' }}>
-            Keyboard Shortcuts
-          </div>
-          <button type="button" className="sb-btn-secondary" onClick={onClose} aria-label="Close Shortcuts">
-            <X size={15} />
-          </button>
-        </div>
+    <ModalDialog open={open} onClose={onClose} title="Keyboard Shortcuts">
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', marginTop: '10px' }}>
           {rows.map(([keyName, desc]) => (
@@ -225,7 +204,6 @@ export function ShortcutsModal({ open, onClose }: { open: boolean; onClose: () =
             </div>
           ))}
         </div>
-      </div>
-    </div>
+    </ModalDialog>
   );
 }

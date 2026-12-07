@@ -8,6 +8,8 @@ import {
   serializeSignPack,
 } from '../engine/dtwMatcher';
 import { speakText } from '../engine/speechEngine';
+import { fetchCustomSignByCode, shareCustomSignToCloud } from '../engine/cloudSync';
+import { Button } from './ui/Primitives';
 
 interface CustomSignStudioProps {
   customSigns: CustomSignTemplate[];
@@ -83,6 +85,46 @@ export function CustomSignStudio({
     setStatusMsg(`Saved "${tpl.label}"! Try doing your sign on the Conversation Desk.`);
     setLabel('');
     setSpokenPhrase('');
+  };
+
+  const [cloudCode, setCloudCode] = useState('');
+  const [cloudBusy, setCloudBusy] = useState(false);
+  const [cloudNotice, setCloudNotice] = useState<string | null>(null);
+
+  const handleShareSign = async (tpl: CustomSignTemplate) => {
+    setCloudBusy(true);
+    setCloudNotice(`Uploading "${tpl.label}" to Cloudflare D1...`);
+    const res = await shareCustomSignToCloud(tpl);
+    setCloudBusy(false);
+    if (res?.shareCode) {
+      try {
+        await navigator.clipboard?.writeText(res.shareCode);
+      } catch {
+        // Clipboard permission is optional.
+      }
+      setCloudNotice(`Shared "${tpl.label}" on Cloudflare D1 — Code: ${res.shareCode} (copied if permitted)`);
+    } else {
+      setCloudNotice('Cloud share unavailable right now — you can still use Export Pack.');
+    }
+  };
+
+  const handleImportByCode = async () => {
+    const clean = cloudCode.trim().toUpperCase();
+    if (!clean) {
+      setCloudNotice('Enter a 6-character D1 share code first.');
+      return;
+    }
+    setCloudBusy(true);
+    setCloudNotice(`Fetching pack ${clean} from Cloudflare D1...`);
+    const imported = await fetchCustomSignByCode(clean);
+    setCloudBusy(false);
+    if (imported) {
+      onSaveSign(imported);
+      setCloudCode('');
+      setCloudNotice(`Imported "${imported.label}" from Cloudflare D1 code ${clean}.`);
+    } else {
+      setCloudNotice(`No shared sign found for code "${clean}".`);
+    }
   };
 
   const handleExport = () => {
@@ -244,7 +286,7 @@ export function CustomSignStudio({
           <div className="sb-card-title">
             <span>Your Custom Sign Library ({customSigns.length})</span>
           </div>
-          <div style={{ display: 'flex', gap: '8px' }}>
+          <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
             <input
               ref={fileInputRef}
               type="file"
@@ -252,25 +294,57 @@ export function CustomSignStudio({
               style={{ display: 'none' }}
               onChange={(e) => void handleImportFile(e)}
             />
-            <button
-              type="button"
-              className="sb-btn-secondary"
-              onClick={() => fileInputRef.current?.click()}
-            >
+            <Button variant="secondary" size="sm" onClick={() => fileInputRef.current?.click()}>
               <Upload size={14} />
               Import Pack
-            </button>
-            <button
-              type="button"
-              className="sb-btn-secondary"
+            </Button>
+            <Button
+              variant="secondary"
+              size="sm"
               disabled={customSigns.length === 0}
               onClick={handleExport}
             >
               <Download size={14} />
               Export Pack
-            </button>
+            </Button>
           </div>
         </div>
+
+        <div className="sb-input-row" style={{ marginTop: 0, marginBottom: '12px' }}>
+          <input
+            type="text"
+            className="sb-input"
+            value={cloudCode}
+            maxLength={12}
+            onChange={(e) => setCloudCode(e.target.value.toUpperCase())}
+            placeholder="Paste D1 share code (e.g. A7K9P2)..."
+            aria-label="Cloudflare D1 share code"
+          />
+          <Button
+            variant="primary"
+            size="sm"
+            disabled={cloudBusy}
+            onClick={() => void handleImportByCode()}
+          >
+            Fetch Code
+          </Button>
+        </div>
+
+        {cloudNotice && (
+          <div
+            style={{
+              marginBottom: '12px',
+              padding: '9px 12px',
+              borderRadius: '10px',
+              background: 'var(--accent-asl-soft)',
+              border: '1px solid rgba(56, 189, 248, 0.3)',
+              color: 'var(--text-primary)',
+              fontSize: '0.82rem',
+            }}
+          >
+            {cloudNotice}
+          </div>
+        )}
 
         {customSigns.length === 0 ? (
           <div style={{ color: 'var(--text-muted)', fontSize: '0.88rem', padding: '16px 0', display: 'flex', flexDirection: 'column', gap: '12px', alignItems: 'flex-start' }}>
@@ -303,22 +377,31 @@ export function CustomSignStudio({
                   </div>
                 </div>
                 <div style={{ display: 'flex', gap: '6px' }}>
-                  <button
-                    type="button"
-                    className="sb-btn-secondary"
+                  <Button
+                    variant="secondary"
+                    size="sm"
+                    disabled={cloudBusy}
+                    onClick={() => void handleShareSign(tpl)}
+                    title="Share sign via Cloudflare D1 code"
+                  >
+                    Share
+                  </Button>
+                  <Button
+                    variant="secondary"
+                    size="sm"
                     onClick={() => speakText(tpl.spokenPhrase)}
                     title="Test voice output"
                   >
                     <Volume2 size={14} />
-                  </button>
-                  <button
-                    type="button"
-                    className="sb-btn-danger"
+                  </Button>
+                  <Button
+                    variant="danger"
+                    size="sm"
                     onClick={() => onDeleteSign(tpl.id)}
                     title="Delete custom sign"
                   >
                     <Trash2 size={14} />
-                  </button>
+                  </Button>
                 </div>
               </div>
             ))}

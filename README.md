@@ -27,6 +27,7 @@ Start with whichever guide fits your background:
 - **Two-Way Conversation Desk:**
   - **Signer → Listener:** Editable Sentence Tray, quick emergency/daily phrase pills, natural English grammar naturalizer (supports ISL Time-first, Subject-Object-Verb, Copula restoration, Clause-final negation, and Wh-questions), Web Speech API voice output (`Space`), and **Flip 180° Listener Display** (`F`).
   - **Listener → Signer:** Live browser microphone Speech-to-Text captions (`M`), full conversation transcript export, and a direct typed-reply box fallback.
+- **Privacy-First Vision + Optional Cloudflare D1 Cloud Sync:** Webcam video never leaves your laptop — **MediaPipe Holistic** + **ONNX Runtime Web (WASM)** execute locally in Chrome/Edge, while a lightweight **Cloudflare Workers + Hono + D1 (`signbridge-db`)** backend persists two-way conversation transcripts and generates shareable 6-character codes for custom sign packs.
 - **No-Camera Sample Playback:** Click any **Test Real Dataset Clip** (`▶ help`, `▶ good`, `▶ hear`, `▶ happy`, `▶ friend`) to watch real held-out `bridgeconn/sign-dictionary-isl` skeleton landmarks stream live through the ONNX neural engine in Chrome/Edge.
 
 ---

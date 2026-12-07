@@ -1,8 +1,9 @@
-import { defineConfig } from 'vitest/config';
+import { cloudflare } from '@cloudflare/vite-plugin';
 import react from '@vitejs/plugin-react';
+import { defineConfig } from 'vitest/config';
 
 export default defineConfig({
-  plugins: [react()],
+  plugins: [react(), ...(process.env.VITEST ? [] : [cloudflare()])],
   server: {
     host: '127.0.0.1',
     port: 5174,
@@ -24,10 +25,11 @@ export default defineConfig({
     chunkSizeWarningLimit: 1200,
     rollupOptions: {
       output: {
-        manualChunks: {
-          react: ['react', 'react-dom'],
-          mediapipe: ['@mediapipe/tasks-vision'],
-          onnx: ['onnxruntime-web'],
+        manualChunks(id) {
+          if (id.includes('node_modules/react')) return 'react';
+          if (id.includes('@mediapipe/tasks-vision')) return 'mediapipe';
+          if (id.includes('onnxruntime-web')) return 'onnx';
+          return undefined;
         },
       },
     },

@@ -36,7 +36,10 @@ Every file in this repository has a focused responsibility. Below is a complete 
 
 ## Browser Web Application (`web/`)
 
-- [web/package.json](../web/package.json) & [web/vite.config.ts](../web/vite.config.ts) & [web/tsconfig.json](../web/tsconfig.json) — Strict TypeScript (`tsc --noEmit`), Vite chunk splitting (`react`, `mediapipe`, `onnx`), Vitest test setup, and preview server (`port 4174`).
+- [web/package.json](../web/package.json), [web/vite.config.ts](../web/vite.config.ts), [web/wrangler.jsonc](../web/wrangler.jsonc), [web/schema.sql](../web/schema.sql), & [web/tsconfig.json](../web/tsconfig.json) — Strict TypeScript (`tsc --noEmit`), Cloudflare Vite plugin + Worker bindings, D1 schema (`sessions`, `conversation_turns`, `custom_sign_packs`), Vitest test setup, and preview server (`port 4174`).
+- [web/src/worker/index.ts](../web/src/worker/index.ts) — Hono Cloudflare Worker API (`/api/health`, `/api/sessions/:sessionId/turns`, `/api/signpacks`, `/api/signpacks/:code`) backed by Cloudflare D1 (`signbridge-db`).
+- [web/src/engine/cloudSync.ts](../web/src/engine/cloudSync.ts) — Fault-tolerant client API helpers syncing conversation transcripts and 6-character D1 custom sign share codes with graceful offline fallback.
+- [web/src/components/ui/Primitives.tsx](../web/src/components/ui/Primitives.tsx) — Accessible `Button`, `Badge`, and `ModalDialog` primitives (`shadcn/ui` MIT conventions).
 - [web/scripts/sync-runtime.mjs](../web/scripts/sync-runtime.mjs) — Copies MediaPipe WASM, ONNX Runtime Web WASM, and `ml/artifacts/*.onnx` into `web/public/` so everything loads locally with zero CDN requirement.
 - [web/src/types/sign.ts](../web/src/types/sign.ts) — Shared TypeScript interfaces (`HolisticFrame`, `PredictionCandidate`, `SentenceToken`, `CustomSignTemplate`, `TrackingDiagnostics`, `AppSettings`).
 - [web/src/vision/featureNormalizer.ts](../web/src/vision/featureNormalizer.ts) — Browser mirror of `ml/features.py` (156-dim features + ASL wrist-normalized projection + INCLUDE virtual canvas adapter).
@@ -49,11 +52,11 @@ Every file in this repository has a focused responsibility. Below is a complete 
 - [web/src/engine/customSignStore.ts](../web/src/engine/customSignStore.ts) — `localStorage` persistence (4-decimal compact rounding) for custom signs and preferences.
 - [web/src/engine/__tests__/engine.test.ts](../web/src/engine/__tests__/engine.test.ts) — Vitest unit tests covering feature invariance, ONNX projections, DTW matching/export, anti-spam gating, and grammar transformation.
 - [web/src/hooks/useSignBridge.ts](../web/src/hooks/useSignBridge.ts) — Coordinates webcam/sample loop, throttled ONNX inference, 30fps `MotionStabilityGate` stepping, custom 3-take recording, speech synthesis, and two-way conversation history.
-- [web/src/components/HeaderBar.tsx](../web/src/components/HeaderBar.tsx) — Top navigation bar (`Conversation Desk`, `Custom Signs`, `Sign Guide`), `ISL | ASL | ISL + ASL` toggle, AI readiness indicator, Settings & Shortcuts buttons.
+- [web/src/components/HeaderBar.tsx](../web/src/components/HeaderBar.tsx) — Top navigation bar (`Conversation Desk`, `Custom Signs`, `Sign Guide`), `ISL | ASL | ISL + ASL` toggle, AI readiness & D1 Cloud sync pills, Settings & Shortcuts buttons.
 - [web/src/components/CameraStage.tsx](../web/src/components/CameraStage.tsx) — Mirrored webcam preview + skeleton canvas + FPS/framing HUD + live AI recognition confidence bar.
 - [web/src/components/SentenceTray.tsx](../web/src/components/SentenceTray.tsx) — Editable token chips tray, Quick Phrases, Speak/Undo/Clear buttons, and real held-out sample clip triggers.
 - [web/src/components/ListenerPanel.tsx](../web/src/components/ListenerPanel.tsx) — High-contrast Spoken Output readout, Flip Screen trigger, Two-Way Live Mic Captions + typed reply fallback, and copyable Conversation Transcript.
-- [web/src/components/CustomSignStudio.tsx](../web/src/components/CustomSignStudio.tsx) — Guided 3-take 5-second custom sign recorder, conflict warnings, voice preview, starter pack loader, and `.signpack.json` export/import.
+- [web/src/components/CustomSignStudio.tsx](../web/src/components/CustomSignStudio.tsx) — Guided 3-take 5-second custom sign recorder, conflict warnings, voice preview, starter pack loader, `.signpack.json` export/import, and D1 share code upload/fetch.
 - [web/src/components/SignGuide.tsx](../web/src/components/SignGuide.tsx) — Searchable directory across `377+` supported `ISL`, `ASL`, and `Custom` signs.
 - [web/src/components/Modals.tsx](../web/src/components/Modals.tsx) — Full-screen Listener Flip (`180°`) modal, Settings modal, and Keyboard Shortcuts modal.
 - [web/src/styles/studio.css](../web/src/styles/studio.css) — High-contrast accessible dark studio styling and responsive desktop/laptop/tablet grid rules.

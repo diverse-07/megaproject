@@ -63,6 +63,7 @@ export default function App() {
         onPackChange={(pack) => sb.setSettings((prev) => ({ ...prev, activePack: pack }))}
         customCount={sb.customSigns.length}
         modelStatus={sb.modelStatus}
+        cloudStatus={sb.cloudStatus}
         onOpenSettings={() => setSettingsOpen(true)}
         onOpenShortcuts={() => setShortcutsOpen(true)}
       />
@@ -120,7 +121,7 @@ export default function App() {
               onToggleListening={sb.toggleListening}
               onSubmitListenerText={sb.submitListenerText}
               history={sb.history}
-              onClearHistory={() => sb.setHistory([])}
+              onClearHistory={sb.clearHistory}
             />
           </div>
         )}

@@ -34,6 +34,13 @@ import {
   HolisticTracker,
 } from '../vision/holisticTracker';
 import { SignOnnxEngine } from '../vision/onnxClassifier';
+import {
+  clearCloudTurns,
+  fetchCloudHealth,
+  loadCloudTurns,
+  saveCloudTurn,
+  type CloudStatus,
+} from '../engine/cloudSync';
 
 interface LoadedSampleClip extends SampleClipMeta {
   frames: HolisticFrame[];
@@ -61,7 +68,40 @@ export function useSignBridge() {
   const [lastSpokenSentence, setLastSpokenSentence] = useState('');
   const [geminiPolishedDraft, setGeminiPolishedDraft] = useState<string | null>(null);
   const [history, setHistory] = useState<ConversationEntry[]>([]);
+  const [cloudStatus, setCloudStatus] = useState<CloudStatus>({
+    connected: false,
+    turnsCount: 0,
+    packsCount: 0,
+  });
   const [voices, setVoices] = useState<VoiceOption[]>([]);
+
+  const refreshCloudStatus = useCallback(() => {
+    void fetchCloudHealth().then((status) => {
+      setCloudStatus(status);
+    });
+  }, []);
+
+  const appendTurn = useCallback((entry: ConversationEntry) => {
+    setHistory((prev) => [...prev, entry]);
+    void saveCloudTurn(entry).then((saved) => {
+      if (saved) {
+        setCloudStatus((prev) => ({
+          ...prev,
+          connected: true,
+          turnsCount: prev.turnsCount + 1,
+        }));
+      }
+    });
+  }, []);
+
+  const clearHistory = useCallback(() => {
+    setHistory([]);
+    void clearCloudTurns().then((cleared) => {
+      if (cleared) {
+        setCloudStatus((prev) => ({ ...prev, connected: true, turnsCount: 0 }));
+      }
+    });
+  }, []);
 
   const [cameraActive, setCameraActive] = useState(false);
   const [cameraError, setCameraError] = useState<string | null>(null);
@@ -154,11 +194,20 @@ export function useSignBridge() {
     });
 
     fetch('/samples/real_isl_samples.json')
-      .then((r) => (r.ok ? r.json() : []))
-      .then((list: LoadedSampleClip[]) => {
+      .then((r) => (r.ok ? (r.json() as Promise<LoadedSampleClip[]>) : ([] as LoadedSampleClip[])))
+      .then((list) => {
         if (mounted && Array.isArray(list)) setSampleClips(list);
       })
       .catch(() => {});
+
+    void fetchCloudHealth().then((status) => {
+      if (mounted) setCloudStatus(status);
+    });
+    void loadCloudTurns().then((remoteTurns) => {
+      if (mounted && remoteTurns && remoteTurns.length > 0) {
+        setHistory((prev) => (prev.length === 0 ? remoteTurns : prev));
+      }
+    });
 
     const refreshVoices = () => setVoices(listEnglishVoices());
     refreshVoices();
@@ -171,10 +220,12 @@ export function useSignBridge() {
       onInterim: (txt) => setInterimCaption(txt),
       onFinal: (txt) => {
         setInterimCaption('');
-        setHistory((prev) => [
-          ...prev,
-          { id: `l_${Date.now()}`, role: 'listener', text: txt, timestamp: Date.now() },
-        ]);
+        appendTurn({
+          id: `l_${Date.now()}`,
+          role: 'listener',
+          text: txt,
+          timestamp: Date.now(),
+        });
       },
       onError: (err) => setMicError(err),
       onStateChange: (active) => setIsListening(active),
@@ -396,19 +447,16 @@ export function useSignBridge() {
       });
     }
 
-    setHistory((prev) => [
-      ...prev,
-      {
-        id: `s_${Date.now()}`,
-        role: 'signer',
-        rawGlosses: raw.join(' · '),
-        text: polished,
-        timestamp: Date.now(),
-        pack: settings.activePack,
-      },
-    ]);
+    appendTurn({
+      id: `s_${Date.now()}`,
+      role: 'signer',
+      rawGlosses: raw.join(' · '),
+      text: polished,
+      timestamp: Date.now(),
+      pack: settings.activePack,
+    });
     setTokens([]);
-  }, [settings, tokens]);
+  }, [appendTurn, settings, tokens]);
 
   const triggerQuickPhrase = useCallback(
     (phrase: string) => {
@@ -420,12 +468,15 @@ export function useSignBridge() {
           voiceURI: settings.voiceURI,
         });
       }
-      setHistory((prev) => [
-        ...prev,
-        { id: `q_${Date.now()}`, role: 'signer', text: phrase, timestamp: Date.now(), pack: settings.activePack },
-      ]);
+      appendTurn({
+        id: `q_${Date.now()}`,
+        role: 'signer',
+        text: phrase,
+        timestamp: Date.now(),
+        pack: settings.activePack,
+      });
     },
-    [settings]
+    [appendTurn, settings]
   );
 
   const recordSingleTake = useCallback(async (onProgress: (pct: number) => void): Promise<number[][]> => {
@@ -460,12 +511,12 @@ export function useSignBridge() {
     else speechCtrlRef.current.start();
   }, [isListening]);
 
-  const submitListenerText = useCallback((text: string) => {
-    setHistory((prev) => [
-      ...prev,
-      { id: `l_${Date.now()}`, role: 'listener', text, timestamp: Date.now() },
-    ]);
-  }, []);
+  const submitListenerText = useCallback(
+    (text: string) => {
+      appendTurn({ id: `l_${Date.now()}`, role: 'listener', text, timestamp: Date.now() });
+    },
+    [appendTurn]
+  );
 
   const activeSampleMeta = useMemo(
     () => sampleClips.find((s) => s.id === activeSampleId)?.label ?? null,
@@ -482,6 +533,9 @@ export function useSignBridge() {
     naturalSentence,
     history,
     setHistory,
+    clearHistory,
+    cloudStatus,
+    refreshCloudStatus,
     voices,
     cameraActive,
     cameraError,

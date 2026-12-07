@@ -3,6 +3,8 @@ import type { ModelStatus, SignLanguagePack } from '../types/sign';
 
 export type WorkspaceTab = 'desk' | 'custom' | 'guide';
 
+import type { CloudStatus } from '../engine/cloudSync';
+
 interface HeaderBarProps {
   activeTab: WorkspaceTab;
   onTabChange: (tab: WorkspaceTab) => void;
@@ -10,6 +12,7 @@ interface HeaderBarProps {
   onPackChange: (pack: SignLanguagePack) => void;
   customCount: number;
   modelStatus: ModelStatus;
+  cloudStatus: CloudStatus;
   onOpenSettings: () => void;
   onOpenShortcuts: () => void;
 }
@@ -21,6 +24,7 @@ export function HeaderBar({
   onPackChange,
   customCount,
   modelStatus,
+  cloudStatus,
   onOpenSettings,
   onOpenShortcuts,
 }: HeaderBarProps) {
@@ -106,6 +110,18 @@ export function HeaderBar({
                 ? `${modelsLoadedCount} AI Models Ready`
                 : 'Loading AI...'}
           </span>
+        </div>
+
+        <div
+          className="sb-status-pill"
+          title={
+            cloudStatus.connected
+              ? `Cloudflare D1 database synced (${cloudStatus.turnsCount} saved turns, ${cloudStatus.packsCount} shared packs)`
+              : 'D1 sync standby — turns still saved in local session'
+          }
+        >
+          <span className={`sb-dot ${cloudStatus.connected ? 'is-ready' : ''}`} />
+          <span>{cloudStatus.connected ? 'D1 Cloud Synced' : 'Local Session'}</span>
         </div>
 
         <button
