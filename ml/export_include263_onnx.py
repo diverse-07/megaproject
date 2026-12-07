@@ -132,6 +132,16 @@ class IncludeTransformer(nn.Module):
         return self.l2(pooled)
 
 
+def _load_include_checkpoint(checkpoint_path: Path) -> dict[str, Any]:
+    scalar_fn = getattr(getattr(np, "_core", np.core).multiarray, "scalar")
+    safe_list: list[Any] = [(scalar_fn, "numpy.core.multiarray.scalar"), np.dtype]
+    float64_dtype = getattr(getattr(np, "dtypes", None), "Float64DType", None)
+    if float64_dtype is not None:
+        safe_list.append(float64_dtype)
+    with torch.serialization.safe_globals(safe_list):
+        return torch.load(checkpoint_path, map_location="cpu", weights_only=True)
+
+
 def export_and_verify(
     checkpoint_path: Path,
     label_map_path: Path,
@@ -139,7 +149,7 @@ def export_and_verify(
     meta_out_path: Path,
     seq_len: int = 60,
 ) -> dict[str, Any]:
-    ckpt = torch.load(checkpoint_path, map_location="cpu", weights_only=False)
+    ckpt = _load_include_checkpoint(checkpoint_path)
     label_map: dict[str, int] = json.loads(label_map_path.read_text(encoding="utf-8"))
     idx_to_label = [label for label, _idx in sorted(label_map.items(), key=lambda kv: kv[1])]
 

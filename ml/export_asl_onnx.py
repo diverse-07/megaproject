@@ -70,9 +70,9 @@ def export_and_verify(
     meta_out_path: Path,
     seq_len: int = 30,
 ) -> dict[str, Any]:
-    checkpoint = torch.load(checkpoint_path, map_location="cpu", weights_only=False)
+    checkpoint = torch.load(checkpoint_path, map_location="cpu", weights_only=True)
     state_dict = checkpoint["model_state_dict"]
-    classes = np.load(classes_path, allow_pickle=True).tolist()
+    classes = np.load(classes_path, allow_pickle=False).tolist()
 
     model = ImprovedASLModel(num_classes=len(classes))
     model.load_state_dict(state_dict, strict=True)

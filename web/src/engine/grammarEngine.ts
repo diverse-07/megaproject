@@ -116,7 +116,7 @@ function mergeFingerspellingLetters(words: string[]): string[] {
 
 /**
  * Deterministic, zero-latency local English naturalizer respecting ISL SOV / ASL Topic-Comment rules.
- * Mirrors linguistic findings documented in chetx27/ishaara-isl (Time-first, SOV, Copula omission, Wh-final).
+ * Based on published ISL linguistic principles (Vasishta, Woodward, & De Santis, 1980).
  */
 export function cleanGlossSequenceOffline(
   rawTokens: string[],

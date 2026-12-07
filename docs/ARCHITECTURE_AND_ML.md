@@ -84,7 +84,7 @@ Input (B, 40, 156)
 
 ## 4. Rule-Based Gloss-to-English Grammar Engine ([grammarEngine.ts](../web/src/engine/grammarEngine.ts))
 
-Applies five deterministic transformations informed by ISL linguistic structure (`chetx27/ishaara-isl` rules):
+Applies five deterministic transformations informed by published ISL linguistic structure (Vasishta, Woodward, & De Santis, 1980):
 1. Adjacent duplicate removal + consecutive single-letter fingerspelling merge (`H E L P` → `HELP`).
 2. Time marker preservation at sentence start (`TOMORROW I MARKET GO` → `"Tomorrow, I go to market."`).
 3. Wh-final question inversion (`YOUR NAME WHAT` → `"What is your name?"`).

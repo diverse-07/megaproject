@@ -7,6 +7,7 @@ Every file in this repository has a focused responsibility. Below is a complete 
 ## Root & Documentation
 
 - [README.md](../README.md) — Project overview, Mermaid pipeline diagram, model metrics table, quickstart, and shortcuts.
+- [LICENSE](../LICENSE) & [THIRD_PARTY_NOTICES.md](../THIRD_PARTY_NOTICES.md) — Project MIT code license, code-vs-weight `CC-BY-SA-4.0` notice, and pinned upstream commit SHAs.
 - [docs/HOW_IT_WORKS_PLAIN_ENGLISH.md](../docs/HOW_IT_WORKS_PLAIN_ENGLISH.md) — Plain-English explanation without technical jargon.
 - [docs/ARCHITECTURE_AND_ML.md](../docs/ARCHITECTURE_AND_ML.md) — Mathematical & deep learning engineering reference.
 - [docs/FILE_GUIDE.md](../docs/FILE_GUIDE.md) — This file-by-file map.
@@ -27,7 +28,7 @@ Every file in this repository has a focused responsibility. Below is a complete 
 - [ml/export_sample_clips.py](../ml/export_sample_clips.py) — Exports `5` held-out validation `.npz` clips (`help`, `good`, `hear`, `happy`, `friend`) into `web/public/samples/real_isl_samples.json` for camera-free browser verification.
 - [ml/export_starter_signpack.py](../ml/export_starter_signpack.py) — Bundles `16` everyday harvested ISL words (`water`, `food`, `mother`, `please`, `thank`, `yes`, etc.) into `web/public/samples/starter_isl.signpack.json`.
 - [ml/tests/test_ml_pipeline.py](../ml/tests/test_ml_pipeline.py) — Unit tests verifying scale/translation invariance, `SignBridgeNet` L2 embedding geometry, and valid ONNX inference across all 3 models.
-- `ml/downloads/` — Downloaded upstream checkpoints & reference parquet (`include263_transformer.pth`, `include_263_label_map.json`, `asl_best_model.pth`, `asl_label_encoder_classes.npy`, `asl_model_config.json`, `wlasl_pose.parquet`).
+- `ml/downloads/` — Downloaded upstream checkpoints (`include263_transformer.pth`, `include_263_label_map.json`, `asl_best_model.pth`, `asl_label_encoder_classes.npy`, `asl_model_config.json`).
 - `ml/data/bridgeconn_isl/` — `254` compressed Holistic `.npz` clips + `manifest.json`.
 - `ml/artifacts/` — Exported `.onnx` models and `*_meta.json` model cards.
 

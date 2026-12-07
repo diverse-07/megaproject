@@ -59,7 +59,7 @@ flowchart LR
 | `asl_77.onnx` | Pretrained **`namratha2412/asl-improved-recognition`** (MIT) | `77` ASL classes (`A–Z` + `51` words) | `64.61%` reported validation accuracy | `12.44 MB` (`9.54e-06` PyTorch↔ONNX diff) |
 | `starter_isl.signpack.json` | Harvested `bridgeconn/sign-dictionary-isl` templates | `16` everyday ISL essentials (`water`, `food`, `please`, `thank`, `yes`, etc.) | Few-shot Cosine+DTW templates | `4.88 MB` JSON |
 
-*(Also tracked in `ml/downloads/` for reference: `Kibalama/wlasl-upper-arm-pose-landmarks` (`wlasl_pose.parquet`, 1,000 rows, 184 ASL labels).)*
+*(Full upstream provenance, pinned commit SHAs, and code-vs-weight licenses (`MIT` code, `Apache-2.0` MediaPipe runtime, `CC-BY-SA-4.0` `bridgeconn` data/derivatives) are documented in [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).)*
 
 ---
 
